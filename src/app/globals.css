@@ -3,7 +3,6 @@
     "Pretendard", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR",
     "Apple SD Gothic Neo", sans-serif;
   --accent: #d95050;
-  --accent-soft: #ffded9;
   color: #242424;
   background: #ffffff;
   color-scheme: light;
@@ -32,13 +31,6 @@ body {
 a {
   color: inherit;
   text-decoration: none;
-  transition:
-    color 160ms ease,
-    background-color 160ms ease;
-}
-
-a:hover {
-  color: var(--accent);
 }
 
 button,
@@ -46,10 +38,6 @@ input,
 textarea,
 select {
   font: inherit;
-}
-
-::selection {
-  background: var(--accent-soft);
 }
 
 .gnb {
@@ -87,11 +75,6 @@ select {
   color: #000000;
   border-radius: 50%;
   transform: translateY(-50%);
-}
-
-.gnb-github:hover {
-  color: var(--accent);
-  background: var(--accent-soft);
 }
 
 .gnb-github:focus-visible {
