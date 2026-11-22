@@ -22,7 +22,7 @@ body {
   margin: 0;
   background: #ffffff;
   color: #242424;
-  font-size: 15px;
+  font-size: 14px;
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
@@ -65,7 +65,7 @@ select {
 .gnb-identity {
   display: block;
   color: #242424;
-  font-size: 17px;
+  font-size: 16px;
   font-weight: 700;
   line-height: 1.4;
 }
@@ -107,7 +107,7 @@ select {
 .site-footer p {
   margin: 0;
   color: #8a8a8a;
-  font-size: 12px;
+  font-size: 11px;
   line-height: 1.5;
 }
 
@@ -128,7 +128,7 @@ select {
 .site-kicker {
   margin: 0 0 8px;
   color: #6b6b6b;
-  font-size: 13px;
+  font-size: 12px;
   font-weight: 500;
   line-height: 1.4;
 }
@@ -144,12 +144,12 @@ select {
 }
 
 .site-header h1 {
-  font-size: 30px;
+  font-size: 28px;
   font-weight: 400;
 }
 
 .post-header h1 {
-  font-size: 28px;
+  font-size: 26px;
   font-weight: 600;
 }
 
@@ -172,7 +172,6 @@ select {
   display: block;
   margin-bottom: 8px;
   color: #6b6b6b;
-  font-size: 13px;
   line-height: 1.4;
 }
 
@@ -190,8 +189,17 @@ select {
 .empty-message {
   margin: 0;
   color: #6b6b6b;
-  font-size: 13px;
   line-height: 1.55;
+}
+
+.post-list-item time,
+.post-list-item p {
+  font-size: 13px;
+}
+
+.post-header time,
+.empty-message {
+  font-size: 12px;
 }
 
 .post-header {
@@ -221,15 +229,15 @@ select {
 }
 
 .post-content h2 {
-  font-size: 22px;
+  font-size: 20px;
 }
 
 .post-content h3 {
-  font-size: 18px;
+  font-size: 17px;
 }
 
 .post-content h4 {
-  font-size: 16px;
+  font-size: 15px;
 }
 
 .post-content p,
@@ -243,7 +251,7 @@ select {
 
 .post-content p {
   font-family: var(--font-sans);
-  font-size: 17px;
+  font-size: 16px;
   line-height: 1.75;
 }
 
@@ -290,7 +298,7 @@ select {
 .post-content pre code {
   padding: 0;
   background: transparent;
-  font-size: 13px;
+  font-size: 12px;
   line-height: 1.7;
 }
 
@@ -306,7 +314,7 @@ select {
   width: 100%;
   overflow-x: auto;
   border-collapse: collapse;
-  font-size: 14px;
+  font-size: 13px;
 }
 
 .post-content th,
@@ -337,11 +345,11 @@ select {
   }
 
   .site-header h1 {
-    font-size: 26px;
+    font-size: 24px;
   }
 
   .post-header h1 {
-    font-size: 24px;
+    font-size: 22px;
   }
 
   .post-list-item article {
@@ -353,15 +361,15 @@ select {
   }
 
   .post-content p {
-    font-size: 16px;
+    font-size: 15px;
     line-height: 1.7;
   }
 
   .post-content h2 {
-    font-size: 20px;
+    font-size: 18px;
   }
 
   .post-content h3 {
-    font-size: 17px;
+    font-size: 16px;
   }
 }
