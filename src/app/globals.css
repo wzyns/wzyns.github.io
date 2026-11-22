@@ -159,10 +159,6 @@ select {
   list-style: none;
 }
 
-.post-list-item {
-  border-bottom: 1px solid #f0f0f0;
-}
-
 .post-list-item article {
   padding: 28px 0;
 }
