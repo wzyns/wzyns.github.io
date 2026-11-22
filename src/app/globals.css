@@ -22,7 +22,7 @@ body {
   margin: 0;
   background: #ffffff;
   color: #242424;
-  font-size: 16px;
+  font-size: 15px;
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
@@ -46,19 +46,26 @@ select {
   user-select: none;
 }
 
+.gnb-inner,
+.site-footer-inner,
+.site-shell,
+.post-shell {
+  width: calc(100% - 48px);
+  max-width: 640px;
+  margin: 0 auto;
+}
+
 .gnb-inner {
   position: relative;
   display: flex;
   align-items: center;
-  width: min(100% - 48px, 720px);
-  margin: 0 auto;
   padding: 20px 0;
 }
 
 .gnb-identity {
   display: block;
   color: #242424;
-  font-size: 18px;
+  font-size: 17px;
   font-weight: 700;
   line-height: 1.4;
 }
@@ -94,22 +101,14 @@ select {
 }
 
 .site-footer-inner {
-  width: min(100% - 48px, 720px);
-  margin: 0 auto;
   padding: 24px 0;
 }
 
 .site-footer p {
   margin: 0;
   color: #8a8a8a;
-  font-size: 13px;
+  font-size: 12px;
   line-height: 1.5;
-}
-
-.site-shell,
-.post-shell {
-  width: min(100% - 48px, 720px);
-  margin: 0 auto;
 }
 
 .site-shell {
@@ -129,7 +128,7 @@ select {
 .site-kicker {
   margin: 0 0 8px;
   color: #6b6b6b;
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 500;
   line-height: 1.4;
 }
@@ -139,17 +138,18 @@ select {
   margin: 0;
   color: #242424;
   font-family: var(--font-sans);
-  font-size: 32px;
   font-weight: 700;
   line-height: 1.12;
   letter-spacing: 0;
 }
 
 .site-header h1 {
+  font-size: 30px;
   font-weight: 400;
 }
 
 .post-header h1 {
+  font-size: 28px;
   font-weight: 600;
 }
 
@@ -176,7 +176,7 @@ select {
   display: block;
   margin-bottom: 8px;
   color: #6b6b6b;
-  font-size: 14px;
+  font-size: 13px;
   line-height: 1.4;
 }
 
@@ -184,7 +184,7 @@ select {
   margin: 0 0 8px;
   color: #242424;
   font-family: var(--font-sans);
-  font-size: 22px;
+  font-size: 20px;
   font-weight: 500;
   line-height: 1.22;
   letter-spacing: 0;
@@ -194,7 +194,7 @@ select {
 .empty-message {
   margin: 0;
   color: #6b6b6b;
-  font-size: 14px;
+  font-size: 13px;
   line-height: 1.55;
 }
 
@@ -225,15 +225,15 @@ select {
 }
 
 .post-content h2 {
-  font-size: 24px;
+  font-size: 22px;
 }
 
 .post-content h3 {
-  font-size: 20px;
+  font-size: 18px;
 }
 
 .post-content h4 {
-  font-size: 17px;
+  font-size: 16px;
 }
 
 .post-content p,
@@ -247,7 +247,7 @@ select {
 
 .post-content p {
   font-family: var(--font-sans);
-  font-size: 18px;
+  font-size: 17px;
   line-height: 1.75;
 }
 
@@ -294,7 +294,7 @@ select {
 .post-content pre code {
   padding: 0;
   background: transparent;
-  font-size: 14px;
+  font-size: 13px;
   line-height: 1.7;
 }
 
@@ -310,7 +310,7 @@ select {
   width: 100%;
   overflow-x: auto;
   border-collapse: collapse;
-  font-size: 15px;
+  font-size: 14px;
 }
 
 .post-content th,
@@ -325,15 +325,11 @@ select {
 }
 
 @media (max-width: 640px) {
-  body {
-    font-size: 16px;
-  }
-
   .site-shell,
   .post-shell,
   .gnb-inner,
   .site-footer-inner {
-    width: min(100% - 32px, 720px);
+    width: calc(100% - 32px);
   }
 
   .site-shell {
@@ -344,9 +340,12 @@ select {
     padding: 32px 0 80px;
   }
 
-  .site-header h1,
+  .site-header h1 {
+    font-size: 26px;
+  }
+
   .post-header h1 {
-    font-size: 28px;
+    font-size: 24px;
   }
 
   .post-list-item article {
@@ -354,19 +353,19 @@ select {
   }
 
   .post-list-item h2 {
-    font-size: 20px;
+    font-size: 18px;
   }
 
   .post-content p {
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.7;
   }
 
   .post-content h2 {
-    font-size: 22px;
+    font-size: 20px;
   }
 
   .post-content h3 {
-    font-size: 19px;
+    font-size: 17px;
   }
 }
